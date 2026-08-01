@@ -1,0 +1,13 @@
+results/
+docs/
+third_party/
+figures/
+tables/
+config/paths.yaml
+*.parquet
+__pycache__/
+*.pyc
+.emb_cache/
+*.jsonl.gz
+.DS_Store
+check_release.sh

@@ -1,0 +1,20 @@
+# Copy to config/paths.yaml and edit. paths.yaml is git-ignored.
+
+# Where the compacted per-condition prediction archives live (<condition>.jsonl.gz).
+results_dir: ./results
+
+# Dataset root for the MIMIC/KARE adapter: the KARE data tree holding the EHR
+# splits and the precomputed similar-patient files. Not distributed with this
+# repository -- obtain MIMIC-III/IV via PhysioNet and build it with KARE.
+kare_data_dir: /path/to/KARE/data
+
+# Manifests (parquet) enumerating the evaluation samples per task/dataset.
+manifest_dir: /path/to/KARE/gpt/manifests
+
+# MedRAG corpus + index root. Large (hundreds of GB) and not distributed;
+# rebuild with the corpus builders under third_party/medrag/data/.
+medrag_corpus_dir: /path/to/MedRAG/src/data/corpus
+
+# Output roots
+figures_dir: ./figures
+tables_dir: ./tables
